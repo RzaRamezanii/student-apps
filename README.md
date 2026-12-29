@@ -5,5 +5,5 @@ Projects built by my students.
 | App | Live demo |
 |---|---|
 | Calculator | https://maktab-o-alamir-calculator.streamlit.app/ |
-| School portal (demo) | PASTE-LINK-HERE |
+| School portal (demo) | https://maktab-o-alamir-students.streamlit.app/ |
 | Report card (demo) | https://maktab-o-alamir-karnameh.streamlit.app/ |
