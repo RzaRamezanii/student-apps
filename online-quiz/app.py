@@ -2671,3 +2671,9 @@ elif st.session_state.step == 99:
                 except Exception as e:
                     st.error(f"❌ خطا در خواندن فایل بکاپ: {e}")
         st.markdown('</div>', unsafe_allow_html=True)
+
+st.markdown(
+    "<div style='direction:rtl; text-align:center; margin-top:24px; padding:14px; border-radius:14px; "
+    "border:1px solid #00e5ff; background:#071326; color:#e0f7ff; font-weight:700;'>ساخته‌شده توسط امیر علی کرمی — مدرسه مکتب الامیر</div>",
+    unsafe_allow_html=True
+)
