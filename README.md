@@ -5,7 +5,6 @@ Midterm projects by selected students of **Maktab Al-Amir School**, academic yea
 ## About
 
 I gave my students a simple challenge: take the Python code they had written in Jupyter Notebook and turn it into a web app with **Streamlit**.
-
 The core logic of each project was written by the students in class. AI tools were used to help with the graphical design.
 
 ## Projects
